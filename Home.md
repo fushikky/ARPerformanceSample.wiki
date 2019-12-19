@@ -1,3 +1,3 @@
 Welcome to the ARPerformanceSample wiki!
 
-[ARPerformanceSampleのWiki](https://github.com/fushikky/ARPerformanceSample/wiki/%23-ARPerformanceSample%E3%81%AEWiki)
+[ARPerformanceSampleのWiki](https://github.com/fushikky/ARPerformanceSample/wiki/ARPerformanceSample%E3%81%AEWiki)
