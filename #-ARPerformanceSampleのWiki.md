@@ -1,8 +1,6 @@
 # ARPerformanceSampleのWiki
 ARKit3 (AR Foundation) を使ってARパフォーマンスを行うためのサンプルプロジェクトです。
-
-arfoundation-samplesを使用しています。
-[GitHub - Unity-Technologies/arfoundation-samples: Example content for Unity projects based on AR Foundation](https://github.com/Unity-Technologies/arfoundation-samples)
+[arfoundation-samples](https://github.com/Unity-Technologies/arfoundation-samples)を拡張する形で構成しています。
 
 ## 実行環境
 以下のソフトウェア、バージョンで動作確認ができています。
