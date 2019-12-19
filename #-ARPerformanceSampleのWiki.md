@@ -89,9 +89,7 @@ SerializeFielで指定したShaderの`_StencilTex"`に検出したhumanStencilTe
 また、こちらもUnityEditor上でのデバッグ用にdebugTextを指定できるようになっています。サンプルとして手を検出したhumanStencilTextureの画像が設定されています。
 
 - OcculusionSample.shader
-設定された _StencilTex
-
-こちらは上記の通りkitasenjudesignさんの解説を参考にしています。
+humanStencilTextureには黒い背景に検出された人物領域が赤色に塗りつぶされたテクスチャが格納されています。こちらのshaderでは、設定された _StencilTex(humanStencilTexture)をもとにカメラ映像の人物領域を赤く塗りつぶしています。こちらは上記の通りkitasenjudesignさんの解説を参考にしています。
 
 
 
